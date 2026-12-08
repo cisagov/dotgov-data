@@ -1,6 +1,6 @@
 ;;
 ;; Domain:     gov.
-;; Exported:   2026-12-07 20:41:30
+;; Exported:   2026-12-08 19:27:25
 ;;
 ;; This file is intended for use for informational and archival
 ;; purposes ONLY and MUST be edited before use on a production
@@ -24,7 +24,7 @@
 ;;
 ;; Use at your own risk.
 ;; SOA Record
-gov.	3600	IN	SOA	a.ns.gov. dns.cloudflare.com. 1796675719 3600 900 604800 300
+gov.	3600	IN	SOA	a.ns.gov. dns.cloudflare.com. 1796757605 3600 900 604800 300
 
 ;; A Records
 a1.domainops.gov.	3600	IN	A	162.159.8.76
@@ -364,7 +364,6 @@ ns1.nnss.gov.	3600	IN	A	192.100.51.206
 ns1.norcopa.gov.	3600	IN	A	209.173.16.94
 ns1.nrd.gov.	3600	IN	A	52.222.56.242
 ns1.nyc.gov.	3600	IN	A	157.188.211.53
-ns1.ny.gov.	3600	IN	A	161.11.226.170
 ns1.occ.gov.	3600	IN	A	162.159.0.233
 ns1.occhelps.gov.	3600	IN	A	162.159.0.233
 ns1.occnet.gov.	3600	IN	A	162.159.0.233
@@ -612,7 +611,7 @@ ns2.norcopa.gov.	3600	IN	A	209.173.16.93
 ns2.nrd.gov.	3600	IN	A	52.222.67.179
 ns2.nwtrb.gov.	3600	IN	A	12.14.15.13
 ns2.nyc.gov.	3600	IN	A	157.188.211.54
-ns2.ny.gov.	3600	IN	A	161.11.228.11
+ns2.ny.gov.	3600	IN	A	161.11.226.170
 ns2.occ.gov.	3600	IN	A	162.159.1.245
 ns2.occhelps.gov.	3600	IN	A	162.159.1.245
 ns2.occnet.gov.	3600	IN	A	162.159.1.245
@@ -739,6 +738,7 @@ ns3.nj.gov.	3600	IN	A	205.251.199.41
 ns3.nrd.gov.	3600	IN	A	52.61.51.239
 ns3.nwtrb.gov.	3600	IN	A	96.89.3.213
 ns3.nyc.gov.	3600	IN	A	157.188.197.38
+ns3.ny.gov.	3600	IN	A	161.11.228.11
 ns3.paloshills-il.gov.	3600	IN	A	50.249.210.210
 ns3.pittstoncity.gov.	3600	IN	A	192.168.42.12
 ns3.pittstoncity.gov.	3600	IN	A	192.168.42.10
@@ -1953,7 +1953,6 @@ fairbanks.gov.	3600	IN	DS	27101 8 2 F8F0975684AA29EBBD2EEDC1D7374DB0FED185DE9471
 fairbanks.gov.	3600	IN	DS	24554 8 2 AEF24DB4E2F7E154C3FA1CE6D62571ECB7F4B49E956059E985DD790B841E05E5
 fairfaxcountyva.gov.	3600	IN	DS	3484 13 2 6F57A0202384AA4C578A5B488E0407B974A21485A0058915019B77FC2CBC1499
 fairfaxcountyvirginia.gov.	3600	IN	DS	24483 13 2 CF7F758A71D07F4150878244C8E40907108FD107E8EBD5DA39C8A28740775FDB
-fairmountfireco.gov.	3600	IN	DS	2371 13 2 C3ECB331ECFADC95335C9B31BF2777EE129E6867E5728C448C4502483E5119D3
 falmouthfirema.gov.	3600	IN	DS	2371 13 2 71751D200718505981C4EE5012B336D258F322EB2936C0AF26F9EA2D5791D1B5
 falmouthfirema.gov.	3600	IN	DS	2371 13 1 4BEF56CB96E377DCE7EBA190F4C152CF738EA2EF
 falmouthma.gov.	3600	IN	DS	2371 13 1 E82527DFC933932B38C7B31BDB9D1089826D2112
@@ -2426,7 +2425,6 @@ idahoprepares.gov.	3600	IN	DS	15682 8 2 6A4F7406E5FFB543ADA3C7DA5547FBAECA2A7ABE
 idahovotes.gov.	3600	IN	DS	2371 13 2 73FCEE81B1819AABD65948BFD5FE7E306BB899ECA0D46DECF5CF1239D77FB300
 idahoworks.gov.	3600	IN	DS	51454 8 2 DFEF523AABFE0D1183533ACD654025D04AF9A078FCA8621D7B772030B77DC282
 idahoworks.gov.	3600	IN	DS	61924 8 2 6D91D50BDE23FF6EE6CADE40412C963DDB2D002FF9537E00BF65971E13D00D91
-idealab.gov.	3600	IN	DS	61304 13 2 22BBD7F8E5B5080C907EE1B206586EA1F64B0A960768B94F6B4BC2DA31D533C5
 identitysandbox.gov.	3600	IN	DS	12872 13 2 4ACB729504F6C0CFF7BBE85C41F0F1ABF1773E6BAE678DC4CA0BAAFB2FB3BBD5
 identitytheft.gov.	3600	IN	DS	14432 13 1 65C017C64FCE0F06179B851CBBA243F4CF3B66B0
 identitytheft.gov.	3600	IN	DS	14432 13 2 4CE230E7CDA16C14DEDA61475BF200778FB7C869817A3BE962F6F1C24C7E80FE
@@ -4181,10 +4179,6 @@ aacog.gov.	10800	IN	NS	a8.uberns.info.
 aacog.gov.	10800	IN	NS	b8.uberns.org.
 aacog.gov.	10800	IN	NS	b8.uberns.info.
 aacog.gov.	10800	IN	NS	a8.uberns.com.
-aanhpiheritage.gov.	10800	IN	NS	ns1-05.azure-dns.com.
-aanhpiheritage.gov.	10800	IN	NS	ns3-05.azure-dns.org.
-aanhpiheritage.gov.	10800	IN	NS	ns4-05.azure-dns.info.
-aanhpiheritage.gov.	10800	IN	NS	ns2-05.azure-dns.net.
 abbevillecitymarshal.gov.	10800	IN	NS	ns1.siteground.net.
 abbevillecitymarshal.gov.	10800	IN	NS	ns2.siteground.net.
 abbevillecitymarshal.gov.	10800	IN	NS	yolanda.ns.cloudflare.com.
@@ -5607,6 +5601,8 @@ ashlandorschools.gov.	10800	IN	NS	ns1.nero.net.
 ashlandorschools.gov.	10800	IN	NS	ns2.nero.net.
 ashlandva.gov.	10800	IN	NS	dns1.civicplus.com.
 ashlandva.gov.	10800	IN	NS	dns2.civicplus.com.
+ashley-nd.gov.	10800	IN	NS	lilith.ns.cloudflare.com.
+ashley-nd.gov.	10800	IN	NS	dan.ns.cloudflare.com.
 ashleyvalleysmb.gov.	10800	IN	NS	susan.ns.cloudflare.com.
 ashleyvalleysmb.gov.	10800	IN	NS	abdullah.ns.cloudflare.com.
 ashleywatersewerut.gov.	10800	IN	NS	ns-129.awsdns-16.com.
@@ -9170,6 +9166,8 @@ cameronwv.gov.	10800	IN	NS	ns-cloud-d2.googledomains.com.
 cameronwv.gov.	10800	IN	NS	ns-cloud-d4.googledomains.com.
 camilluspolice.gov.	10800	IN	NS	ian.ns.cloudflare.com.
 camilluspolice.gov.	10800	IN	NS	karina.ns.cloudflare.com.
+cammackvillage-ar.gov.	10800	IN	NS	ns81.worldnic.com.
+cammackvillage-ar.gov.	10800	IN	NS	ns82.worldnic.com.
 campbellca.gov.	10800	IN	NS	cmtu.mt.ns.els-gms.att.net.
 campbellca.gov.	10800	IN	NS	cbru.br.ns.els-gms.att.net.
 campbellcofirewy.gov.	10800	IN	NS	ns-cloud-e2.googledomains.com.
@@ -14024,8 +14022,8 @@ covinaca.gov.	10800	IN	NS	ns-1562.awsdns-03.co.uk.
 covinaca.gov.	10800	IN	NS	ns-1327.awsdns-37.org.
 covinaca.gov.	10800	IN	NS	ns-272.awsdns-34.com.
 covinaca.gov.	10800	IN	NS	ns-518.awsdns-00.net.
-covingtonal911.gov.	10800	IN	NS	ns69.domaincontrol.com.
-covingtonal911.gov.	10800	IN	NS	ns70.domaincontrol.com.
+covingtonal911.gov.	10800	IN	NS	ns73.domaincontrol.com.
+covingtonal911.gov.	10800	IN	NS	ns74.domaincontrol.com.
 covingtoncountyal.gov.	10800	IN	NS	dns3.civicplus.com.
 covingtoncountyal.gov.	10800	IN	NS	dns4.civicplus.com.
 covingtoncountyms.gov.	10800	IN	NS	mace.netdoor.com.
@@ -15077,8 +15075,8 @@ delraybeachfl.gov.	10800	IN	NS	ns12.dnsmadeeasy.com.
 delraybeachfl.gov.	10800	IN	NS	ns15.dnsmadeeasy.com.
 delraybeachfl.gov.	10800	IN	NS	ns13.dnsmadeeasy.com.
 delraybeachfl.gov.	10800	IN	NS	ns11.dnsmadeeasy.com.
-delreyoaks.gov.	10800	IN	NS	dns101.register.com.
-delreyoaks.gov.	10800	IN	NS	dns102.register.com.
+delreyoaks.gov.	10800	IN	NS	ns56.worldnic.com.
+delreyoaks.gov.	10800	IN	NS	ns55.worldnic.com.
 delriotx.gov.	10800	IN	NS	ganz.ns.cloudflare.com.
 delriotx.gov.	10800	IN	NS	harleigh.ns.cloudflare.com.
 deltacountyco.gov.	10800	IN	NS	authns1.qwest.net.
@@ -16141,8 +16139,8 @@ eastonmcwi.gov.	10800	IN	NS	ns65.domaincontrol.com.
 eastonmcwi.gov.	10800	IN	NS	ns66.domaincontrol.com.
 eastonmd.gov.	10800	IN	NS	ns76.domaincontrol.com.
 eastonmd.gov.	10800	IN	NS	ns75.domaincontrol.com.
-eastonnh.gov.	10800	IN	NS	ed.ns.cloudflare.com.
-eastonnh.gov.	10800	IN	NS	aisha.ns.cloudflare.com.
+eastonnh.gov.	10800	IN	NS	cody.ns.cloudflare.com.
+eastonnh.gov.	10800	IN	NS	mimi.ns.cloudflare.com.
 eastonny.gov.	10800	IN	NS	ns-1768.awsdns-29.co.uk.
 eastonny.gov.	10800	IN	NS	ns-1251.awsdns-28.org.
 eastonny.gov.	10800	IN	NS	ns-70.awsdns-08.com.
@@ -17235,8 +17233,6 @@ fairmontnc.gov.	10800	IN	NS	ns-1116.awsdns-11.org.
 fairmontnc.gov.	10800	IN	NS	ns-1994.awsdns-57.co.uk.
 fairmontwv.gov.	10800	IN	NS	dns1.civicplus.com.
 fairmontwv.gov.	10800	IN	NS	dns2.civicplus.com.
-fairmountfireco.gov.	10800	IN	NS	teresa.ns.cloudflare.com.
-fairmountfireco.gov.	10800	IN	NS	zeus.ns.cloudflare.com.
 fairmountga.gov.	10800	IN	NS	ns39.domaincontrol.com.
 fairmountga.gov.	10800	IN	NS	ns40.domaincontrol.com.
 fairmountheightsmd.gov.	10800	IN	NS	dns1.civicplus.com.
@@ -18968,8 +18964,10 @@ friendshipwi.gov.	10800	IN	NS	adam.ns.cloudflare.com.
 friendshipwi.gov.	10800	IN	NS	mona.ns.cloudflare.com.
 friendsvillemd.gov.	10800	IN	NS	pdns11.domaincontrol.com.
 friendsvillemd.gov.	10800	IN	NS	pdns12.domaincontrol.com.
-friendsvilletn.gov.	10800	IN	NS	dns2.vc3.com.
-friendsvilletn.gov.	10800	IN	NS	dns1.vc3.com.
+friendsvilletn.gov.	10800	IN	NS	ns1-01.azure-dns.com.
+friendsvilletn.gov.	10800	IN	NS	ns2-01.azure-dns.net.
+friendsvilletn.gov.	10800	IN	NS	ns3-01.azure-dns.org.
+friendsvilletn.gov.	10800	IN	NS	ns4-01.azure-dns.info.
 friendswoodtx.gov.	10800	IN	NS	ns05.domaincontrol.com.
 friendswoodtx.gov.	10800	IN	NS	ns06.domaincontrol.com.
 frioesd1.gov.	10800	IN	NS	ben.ns.cloudflare.com.
@@ -19765,6 +19763,8 @@ glenvillewv.gov.	10800	IN	NS	adam.ns.cloudflare.com.
 glenvillewv.gov.	10800	IN	NS	mona.ns.cloudflare.com.
 glenwillow-oh.gov.	10800	IN	NS	ns2.imaginenet.net.
 glenwillow-oh.gov.	10800	IN	NS	ns1.imaginenet.net.
+glenwoodar.gov.	10800	IN	NS	hgns1.hostgator.com.
+glenwoodar.gov.	10800	IN	NS	hgns2.hostgator.com.
 glenwoodpolicemn.gov.	10800	IN	NS	keenan.ns.cloudflare.com.
 glenwoodpolicemn.gov.	10800	IN	NS	macy.ns.cloudflare.com.
 glenwoodspringsco.gov.	10800	IN	NS	dawn.ns.cloudflare.com.
@@ -26578,11 +26578,6 @@ lowellar.gov.	10800	IN	NS	freedns1.registrar-servers.com.
 lowellar.gov.	10800	IN	NS	freedns2.registrar-servers.com.
 lowellar.gov.	10800	IN	NS	freedns3.registrar-servers.com.
 lowellar.gov.	10800	IN	NS	freedns4.registrar-servers.com.
-lowellarkansas.gov.	10800	IN	NS	freedns2.registrar-servers.com.
-lowellarkansas.gov.	10800	IN	NS	freedns3.registrar-servers.com.
-lowellarkansas.gov.	10800	IN	NS	freedns4.registrar-servers.com.
-lowellarkansas.gov.	10800	IN	NS	freedns5.registrar-servers.com.
-lowellarkansas.gov.	10800	IN	NS	freedns1.registrar-servers.com.
 lowellma.gov.	10800	IN	NS	ns4157.dns.dyn.com.
 lowellma.gov.	10800	IN	NS	ns3142.dns.dyn.com.
 lowellma.gov.	10800	IN	NS	ns2137.dns.dyn.com.
@@ -26602,10 +26597,6 @@ lowerallowayscreek-nj.gov.	10800	IN	NS	dns3.civicplus.com.
 lowerallowayscreek-nj.gov.	10800	IN	NS	dns4.civicplus.com.
 lowerchancefordtwppa.gov.	10800	IN	NS	ns8217.hostgator.com.
 lowerchancefordtwppa.gov.	10800	IN	NS	ns8218.hostgator.com.
-lowerdrugcosts.gov.	10800	IN	NS	ns4-05.azure-dns.info.
-lowerdrugcosts.gov.	10800	IN	NS	ns1-05.azure-dns.com.
-lowerdrugcosts.gov.	10800	IN	NS	ns2-05.azure-dns.net.
-lowerdrugcosts.gov.	10800	IN	NS	ns3-05.azure-dns.org.
 lowergwyneddpd.gov.	10800	IN	NS	ns15.digicertdns.net.
 lowergwyneddpd.gov.	10800	IN	NS	ns10.digicertdns.com.
 lowergwyneddpd.gov.	10800	IN	NS	ns11.digicertdns.com.
@@ -27297,8 +27288,8 @@ manorhaven.gov.	10800	IN	NS	ns1045.ui-dns.de.
 manorhaven.gov.	10800	IN	NS	ns1045.ui-dns.biz.
 manortx.gov.	10800	IN	NS	zod.ns.cloudflare.com.
 manortx.gov.	10800	IN	NS	sandra.ns.cloudflare.com.
-mansfieldct.gov.	10800	IN	NS	ns2.cen.ct.gov.
-mansfieldct.gov.	10800	IN	NS	ns1.cen.ct.gov.
+mansfieldct.gov.	10800	IN	NS	dana.ns.cloudflare.com.
+mansfieldct.gov.	10800	IN	NS	kyrie.ns.cloudflare.com.
 mansfieldga.gov.	10800	IN	NS	ns56.domaincontrol.com.
 mansfieldga.gov.	10800	IN	NS	ns55.domaincontrol.com.
 mansfieldohio.gov.	10800	IN	NS	ns1.wpdns.host.
@@ -28182,10 +28173,6 @@ medicalcountermeasures.gov.	10800	IN	NS	ns4-03.azure-dns.info.
 medicalcountermeasures.gov.	10800	IN	NS	ns3-03.azure-dns.org.
 medicallakecity.gov.	10800	IN	NS	janet.ns.cloudflare.com.
 medicallakecity.gov.	10800	IN	NS	alfred.ns.cloudflare.com.
-medicamentosbajoprecio.gov.	10800	IN	NS	ns3-02.azure-dns.org.
-medicamentosbajoprecio.gov.	10800	IN	NS	ns2-02.azure-dns.net.
-medicamentosbajoprecio.gov.	10800	IN	NS	ns4-02.azure-dns.info.
-medicamentosbajoprecio.gov.	10800	IN	NS	ns1-02.azure-dns.com.
 medicare.gov.	10800	IN	NS	a1-86.akam.net.
 medicare.gov.	10800	IN	NS	a3-66.akam.net.
 medicare.gov.	10800	IN	NS	a8-67.akam.net.
@@ -32240,8 +32227,8 @@ nycourts.gov.	10800	IN	NS	martin.ns.cloudflare.com.
 nycourts.gov.	10800	IN	NS	ainsley.ns.cloudflare.com.
 nyecountynv.gov.	10800	IN	NS	dns4.civicplus.com.
 nyecountynv.gov.	10800	IN	NS	dns3.civicplus.com.
+ny.gov.	10800	IN	NS	ns3.ny.gov.
 ny.gov.	10800	IN	NS	ns2.ny.gov.
-ny.gov.	10800	IN	NS	ns1.ny.gov.
 nygreene.gov.	10800	IN	NS	ns67.domaincontrol.com.
 nygreene.gov.	10800	IN	NS	ns68.domaincontrol.com.
 nyirc.gov.	10800	IN	NS	ns1.dotster.com.
@@ -32260,16 +32247,12 @@ nypa.gov.	10800	IN	NS	a10-67.akam.net.
 nypa.gov.	10800	IN	NS	a11-67.akam.net.
 nypa.gov.	10800	IN	NS	a14-66.akam.net.
 nypa.gov.	10800	IN	NS	a16-67.akam.net.
-nyprepare.gov.	10800	IN	NS	cmtu.mt.ns.els-gms.att.net.
+nyprepare.gov.	10800	IN	NS	ns3.ny.gov.
 nyprepare.gov.	10800	IN	NS	ns2.ny.gov.
-nyprepare.gov.	10800	IN	NS	cbru.br.ns.els-gms.att.net.
-nyprepare.gov.	10800	IN	NS	ns1.ny.gov.
 nysassembly.gov.	10800	IN	NS	ns1.dotster.com.
 nysassembly.gov.	10800	IN	NS	ns2.dotster.com.
-nysdot.gov.	10800	IN	NS	ns1.ny.gov.
-nysdot.gov.	10800	IN	NS	cbru.br.ns.els-gms.att.net.
+nysdot.gov.	10800	IN	NS	ns3.ny.gov.
 nysdot.gov.	10800	IN	NS	ns2.ny.gov.
-nysdot.gov.	10800	IN	NS	cmtu.mt.ns.els-gms.att.net.
 nysed.gov.	10800	IN	NS	dmtu.mt.ns.els-gms.att.net.
 nysed.gov.	10800	IN	NS	srv21.nysed.gov.
 nysed.gov.	10800	IN	NS	dbru.br.ns.els-gms.att.net.
@@ -32277,8 +32260,8 @@ nysenate.gov.	10800	IN	NS	ns-cloud-a1.googledomains.com.
 nysenate.gov.	10800	IN	NS	ns-cloud-a2.googledomains.com.
 nysenate.gov.	10800	IN	NS	ns-cloud-a3.googledomains.com.
 nysenate.gov.	10800	IN	NS	ns-cloud-a4.googledomains.com.
-nystax.gov.	10800	IN	NS	cmtu.mt.ns.els-gms.att.net.
-nystax.gov.	10800	IN	NS	cbru.br.ns.els-gms.att.net.
+nystax.gov.	10800	IN	NS	ns3.ny.gov.
+nystax.gov.	10800	IN	NS	ns2.ny.gov.
 nystrs.gov.	10800	IN	NS	ns1.nystrs.org.
 nystrs.gov.	10800	IN	NS	ns2.nystrs.org.
 nytownofcharleston.gov.	10800	IN	NS	ns4-03.azure.dns.info.
@@ -32289,9 +32272,7 @@ nytownofglen.gov.	10800	IN	NS	ns1-35.azure-dns.com.
 nytownofglen.gov.	10800	IN	NS	ns2-35.azure-dns.net.
 nytownofglen.gov.	10800	IN	NS	ns3-35.azure-dns.org.
 nytownofglen.gov.	10800	IN	NS	ns4-35.azure-dns.info.
-nyvotes.gov.	10800	IN	NS	cmtu.mt.ns.els-gms.att.net.
-nyvotes.gov.	10800	IN	NS	cbru.br.ns.els-gms.att.net.
-nyvotes.gov.	10800	IN	NS	ns1.ny.gov.
+nyvotes.gov.	10800	IN	NS	ns3.ny.gov.
 nyvotes.gov.	10800	IN	NS	ns2.ny.gov.
 oakbluffsma.gov.	10800	IN	NS	dns1.civicplus.com.
 oakbluffsma.gov.	10800	IN	NS	dns2.civicplus.com.
@@ -35739,6 +35720,8 @@ putnam-fl.gov.	10800	IN	NS	ns-1222.awsdns-24.org.
 putnam-fl.gov.	10800	IN	NS	ns-898.awsdns-48.net.
 putnam-ga.gov.	10800	IN	NS	ns1.use2.jethosting.com.
 putnam-ga.gov.	10800	IN	NS	ns2.use2.jethosting.com.
+putnamgataxcomm.gov.	10800	IN	NS	ns1.wixdns.net.
+putnamgataxcomm.gov.	10800	IN	NS	ns0.wixdns.net.
 putnamil.gov.	10800	IN	NS	ns1.softlayer.com.
 putnamil.gov.	10800	IN	NS	ns2.softlayer.com.
 putnamtncourtclerk.gov.	10800	IN	NS	ns53.domaincontrol.com.
@@ -42596,8 +42579,10 @@ townofchampionny.gov.	10800	IN	NS	ignat.ns.cloudflare.com.
 townofchampionny.gov.	10800	IN	NS	elisa.ns.cloudflare.com.
 townofchamplain.gov.	10800	IN	NS	ns51.domaincontrol.com.
 townofchamplain.gov.	10800	IN	NS	ns52.domaincontrol.com.
-townofchapelhilltn.gov.	10800	IN	NS	dns1.vc3.com.
-townofchapelhilltn.gov.	10800	IN	NS	dns2.vc3.com.
+townofchapelhilltn.gov.	10800	IN	NS	ns-620.awsdns-13.net.
+townofchapelhilltn.gov.	10800	IN	NS	ns-1141.awsdns-14.org.
+townofchapelhilltn.gov.	10800	IN	NS	ns-1668.awsdns-16.co.uk.
+townofchapelhilltn.gov.	10800	IN	NS	ns-462.awsdns-57.com.
 townofcharltonny.gov.	10800	IN	NS	dns1.easydns.com.
 townofcharltonny.gov.	10800	IN	NS	dns2.easydns.net.
 townofcharltonny.gov.	10800	IN	NS	dns3.easydns.org.
@@ -44453,12 +44438,8 @@ troutlakemn.gov.	10800	IN	NS	ns35.domaincontrol.com.
 troutlakemn.gov.	10800	IN	NS	ns36.domaincontrol.com.
 troutmannc.gov.	10800	IN	NS	uriah.ns.cloudflare.com.
 troutmannc.gov.	10800	IN	NS	annalise.ns.cloudflare.com.
-troyal.gov.	10800	IN	NS	ns12.dnsmadeeasy.com.
-troyal.gov.	10800	IN	NS	ns14.dnsmadeeasy.com.
-troyal.gov.	10800	IN	NS	ns13.dnsmadeeasy.com.
-troyal.gov.	10800	IN	NS	ns10.dnsmadeeasy.com.
-troyal.gov.	10800	IN	NS	ns15.dnsmadeeasy.com.
-troyal.gov.	10800	IN	NS	ns11.dnsmadeeasy.com.
+troyal.gov.	10800	IN	NS	junade.ns.cloudflare.com.
+troyal.gov.	10800	IN	NS	zelda.ns.cloudflare.com.
 troymi.gov.	10800	IN	NS	frida.ns.cloudflare.com.
 troymi.gov.	10800	IN	NS	emerson.ns.cloudflare.com.
 troyny.gov.	10800	IN	NS	lorna.ns.cloudflare.com.
@@ -48371,8 +48352,8 @@ wiconnections2030.gov.	10800	IN	NS	bigred3.state.wi.us.
 wiconnections2030.gov.	10800	IN	NS	bigred.state.wi.us.
 wicourts.gov.	10800	IN	NS	ns1.wicourts.gov.
 wicourts.gov.	10800	IN	NS	ns2.wicourts.gov.
-widatcp.gov.	10800	IN	NS	bigred.state.wi.us.
-widatcp.gov.	10800	IN	NS	bigred3.state.wi.us.
+widatcp.gov.	10800	IN	NS	emily.ns.cloudflare.com.
+widatcp.gov.	10800	IN	NS	algin.ns.cloudflare.com.
 widma.gov.	10800	IN	NS	ns1-01.azure-dns.com.
 widma.gov.	10800	IN	NS	ns2-01.azure-dns.net.
 widma.gov.	10800	IN	NS	ns3-01.azure-dns.org.
@@ -48513,8 +48494,8 @@ williamsvilleny.gov.	10800	IN	NS	pdns05.domaincontrol.com.
 williamsvilleny.gov.	10800	IN	NS	pdns06.domaincontrol.com.
 williamsvilleny.gov.	10800	IN	NS	ns46.domaincontrol.com.
 williamsvilleny.gov.	10800	IN	NS	ns45.domaincontrol.com.
-willingboronj.gov.	10800	IN	NS	ns68.domaincontrol.com.
 willingboronj.gov.	10800	IN	NS	ns67.domaincontrol.com.
+willingboronj.gov.	10800	IN	NS	ns68.domaincontrol.com.
 willingny.gov.	10800	IN	NS	ns57.domaincontrol.com.
 willingny.gov.	10800	IN	NS	ns58.domaincontrol.com.
 willingtonct.gov.	10800	IN	NS	maxim.ns.cloudflare.com.
