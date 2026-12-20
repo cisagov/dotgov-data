@@ -1,6 +1,6 @@
 ;;
 ;; Domain:     gov.
-;; Exported:   2026-12-19 13:05:46
+;; Exported:   2026-12-20 13:11:26
 ;;
 ;; This file is intended for use for informational and archival
 ;; purposes ONLY and MUST be edited before use on a production
@@ -24,7 +24,7 @@
 ;;
 ;; Use at your own risk.
 ;; SOA Record
-gov.	3600	IN	SOA	a.ns.gov. dns.cloudflare.com. 1797685235 3600 900 604800 300
+gov.	3600	IN	SOA	a.ns.gov. dns.cloudflare.com. 1797771911 3600 900 604800 300
 
 ;; A Records
 a1.domainops.gov.	3600	IN	A	162.159.8.76
@@ -372,6 +372,7 @@ ns1.pacodeandbulletin.gov.	3600	IN	A	216.157.112.130
 ns1.paloshills-il.gov.	3600	IN	A	12.226.45.227
 ns1.portercountyin.gov.	3600	IN	A	162.159.10.64
 ns1.portlandoregon.gov.	3600	IN	A	74.120.152.97
+ns1.pppl.gov.	3600	IN	A	198.41.213.86
 ns1.reno.gov.	3600	IN	A	162.159.8.202
 ns1.richmondvaems.gov.	3600	IN	A	209.59.187.1
 ns1.riversidesheriff.gov.	3600	IN	A	158.61.20.150
@@ -620,6 +621,7 @@ ns2.pacodeandbulletin.gov.	3600	IN	A	216.157.112.129
 ns2.paloshills-il.gov.	3600	IN	A	12.226.45.228
 ns2.portercountyin.gov.	3600	IN	A	173.245.59.15
 ns2.portlandoregon.gov.	3600	IN	A	74.120.152.197
+ns2.pppl.gov.	3600	IN	A	172.64.43.83
 ns2.reno.gov.	3600	IN	A	162.159.9.132
 ns2.richmondvaems.gov.	3600	IN	A	209.59.187.1
 ns2.riversidesheriff.gov.	3600	IN	A	158.61.20.151
@@ -740,6 +742,7 @@ ns3.ny.gov.	3600	IN	A	161.11.228.11
 ns3.paloshills-il.gov.	3600	IN	A	50.249.210.210
 ns3.pittstoncity.gov.	3600	IN	A	192.168.42.12
 ns3.pittstoncity.gov.	3600	IN	A	192.168.42.10
+ns3.pppl.gov.	3600	IN	A	162.159.84.162
 ns3.rocklandcountyny.gov.	3600	IN	A	208.80.125.159
 ns3.sammamishwa.gov.	3600	IN	A	208.80.125.4
 ns3.sbwsb.gov.	3600	IN	A	205.251.196.39
@@ -884,7 +887,6 @@ www.ns2.juabsheriff.gov.	3600	IN	A	199.34.228.71
 www.townofcottonmn.gov.	3600	IN	A	199.34.228.75
 xdns1.uscourts.cavc.gov.	3600	IN	A	63.147.68.53
 xdns2.uscourts.cavc.gov.	3600	IN	A	69.7.98.212
-xdns.pppl.gov.	3600	IN	A	192.188.106.232
 yamuna.sba.gov.	3600	IN	A	40.90.245.130
 
 ;; AAAA Records
@@ -998,6 +1000,7 @@ ns1.occnet.gov.	3600	IN	AAAA	2400:cb00:2049:1::a29f:e9
 ns1.ofr.gov.	3600	IN	AAAA	2400:cb00:2049:1::a29f:47f
 ns1.ots.gov.	3600	IN	AAAA	2400:cb00:2049:1::a29f:e9
 ns1.portercountyin.gov.	3600	IN	AAAA	2400:cb00:2049:1::a29f:a40
+ns1.pppl.gov.	3600	IN	AAAA	2606:4700:115::caa:1
 ns1.savingsbond.gov.	3600	IN	AAAA	2400:cb00:2049:1::a29f:e9
 ns1.savingsbonds.gov.	3600	IN	AAAA	2400:cb00:2049:1::a29f:e9
 ns1.savingsbondwizard.gov.	3600	IN	AAAA	2400:cb00:2049:1::a29f:e9
@@ -1089,6 +1092,7 @@ ns2.occnet.gov.	3600	IN	AAAA	2400:cb00:2049:1::a29f:1f5
 ns2.ofr.gov.	3600	IN	AAAA	2400:cb00:2049:1::a29f:53a
 ns2.ots.gov.	3600	IN	AAAA	2400:cb00:2049:1::a29f:1f5
 ns2.portercountyin.gov.	3600	IN	AAAA	2400:cb00:2049:1::adf5:3b0f
+ns2.pppl.gov.	3600	IN	AAAA	2803:f800:55::b98:1
 ns2.savingsbond.gov.	3600	IN	AAAA	2400:cb00:2049:1::a29f:1f5
 ns2.savingsbonds.gov.	3600	IN	AAAA	2400:cb00:2049:1::a29f:1f5
 ns2.savingsbondwizard.gov.	3600	IN	AAAA	2400:cb00:2049:1::a29f:1f5
@@ -1124,6 +1128,7 @@ ns3.nationalresourcedirectory.gov.	3600	IN	AAAA	2600:1f12:cf5:601:6ffb:8ad6:57c5
 ns3.nih.gov.	3600	IN	AAAA	2607:f220:402:1801::a570:4e6
 ns3.nj.gov.	3600	IN	AAAA	2600:9000:5307:2900::1
 ns3.nrd.gov.	3600	IN	AAAA	2600:1f12:cf5:601:6ffb:8ad6:57c5:3b9c
+ns3.pppl.gov.	3600	IN	AAAA	2a06:98c1:55::451:1
 ns3.usap.gov.	3600	IN	AAAA	2620:11d:3001:1104::399
 ns3x.va.gov.	3600	IN	AAAA	2600:8020:0:5::151
 ns4.max.gov.	3600	IN	AAAA	2620:10f:b000:406::177
@@ -2653,6 +2658,7 @@ lcrmscp.gov.	3600	IN	DS	2371 13 2 EDBE6872B784278BBAE387D20A83C1F891454F063CBF29
 lctl.gov.	3600	IN	DS	2371 13 2 765FDC242E1E4B61A26FE67010FEBB431C6D5F4D56610BB82AB3E20E8387B819
 lda.gov.	3600	IN	DS	36371 8 2 79FAE29FFFF7B7CC9AA46F4448DAC9EC7B10396E8E16CC719057E037FC749D47
 ledyardct.gov.	3600	IN	DS	2371 13 2 70EA8CE1949CBB7346927222D8F89CBA322AF437EBB72127CCDCF98E4313FB10
+ledyardhousingct.gov.	3600	IN	DS	2371 13 2 F09B09A7F35F9407F1A07211960BC7DA26D384D7B45D8A7DE5C0A7BDE0BEEB92
 leeclerkfl.gov.	3600	IN	DS	12529 13 2 B64C36EDA8157F1CF410037EB8546B87B34329C92277DD8292F270B99872E5DE
 leecountyalcoroner.gov.	3600	IN	DS	2371 13 2 ECAEF0DB2E87A83F9DB58BFE95F374224174F15640738F6FB07AB2EA11DAFE79
 leecountyclerkar.gov.	3600	IN	DS	2371 13 2 413930C219980F5CBE341BE6677DDC02475946DDA78E064F8BB8292678897E3F
@@ -3278,6 +3284,7 @@ postoffice.gov.	3600	IN	DS	16503 7 2 3F768409A3406E7FE67C029C4BDA7722812FF7A0E16
 potosivlgwi.gov.	3600	IN	DS	2371 13 2 5B1D334181AFD1C06F598B553D524B75215115D52D41A0CE7F3988FED5B553D1
 potterneb.gov.	3600	IN	DS	2371 13 2 BC7EB1DC313A81C94F696D8BB92080B7485FDFA56256036F308524D1ACEF104A
 power2prevent.gov.	3600	IN	DS	2371 13 2 508827826B1013ED02E39F3007D548A15E65A94D06036C413FAF7B4893CB1452
+pppl.gov.	3600	IN	DS	2371 13 2 C130C8FDDA5DBE89B9812A6B3FF56F5E041393DDFF9F5E329597CA2830469C69
 pppo.gov.	3600	IN	DS	40232 13 2 073127268394E2A930E52A38593AD2D6AE251D695F7D06927DDAE65506FB7D4F
 prattville-al.gov.	3600	IN	DS	2371 13 2 9693912800FA455A26234838AC3D5E09727A75663E38742264B04A110BD9FFE3
 prattvilleal.gov.	3600	IN	DS	2371 13 2 9710F9862029C37DAFB7EFA3C0B5EB21FBCAA905C60DF91B3A42685CE3D9B22B
@@ -5444,7 +5451,7 @@ argylewi.gov.	10800	IN	NS	ns1.bdm.microsoftonline.com.
 argylewi.gov.	10800	IN	NS	ns2.bdm.microsoftonline.com.
 argylewi.gov.	10800	IN	NS	ns3.bdm.microsoftonline.com.
 argylewi.gov.	10800	IN	NS	ns4.bdm.microsoftonline.com.
-aritonal.gov.	10800	IN	NS	isla.nc.cloudflare.com.
+aritonal.gov.	10800	IN	NS	isla.ns.cloudflare.com.
 aritonal.gov.	10800	IN	NS	vick.ns.cloudflare.com.
 arizona.gov.	10800	IN	NS	ns-1350.awsdns-40.org.
 arizona.gov.	10800	IN	NS	ns-913.awsdns-50.net.
@@ -25604,6 +25611,8 @@ leclaireiowa.gov.	10800	IN	NS	ns26.domaincontrol.com.
 leclaireiowa.gov.	10800	IN	NS	ns25.domaincontrol.com.
 ledyardct.gov.	10800	IN	NS	johnny.ns.cloudflare.com.
 ledyardct.gov.	10800	IN	NS	lovisa.ns.cloudflare.com.
+ledyardhousingct.gov.	10800	IN	NS	louis.ns.cloudflare.com.
+ledyardhousingct.gov.	10800	IN	NS	maleah.ns.cloudflare.com.
 leeardistrictcourt.gov.	10800	IN	NS	major.ns.cloudflare.com.
 leeardistrictcourt.gov.	10800	IN	NS	serena.ns.cloudflare.com.
 leeclerkfl.gov.	10800	IN	NS	ns2.leeclerkfl.gov.
@@ -35441,9 +35450,9 @@ ppdcecc.gov.	10800	IN	NS	jerry.ns.cloudflare.com.
 ppms.gov.	10800	IN	NS	ns-61.awsdns-07.com.
 ppms.gov.	10800	IN	NS	ns-853.awsdns-42.net.
 ppms.gov.	10800	IN	NS	ns-1483.awsdns-57.org.
-pppl.gov.	10800	IN	NS	adns1.es.net.
-pppl.gov.	10800	IN	NS	adns2.es.net.
-pppl.gov.	10800	IN	NS	xdns.pppl.gov.
+pppl.gov.	10800	IN	NS	ns1.pppl.gov.
+pppl.gov.	10800	IN	NS	ns2.pppl.gov.
+pppl.gov.	10800	IN	NS	ns3.pppl.gov.
 pppo.gov.	10800	IN	NS	ns1-06.azure-dns.com.
 pppo.gov.	10800	IN	NS	ns2-06.azure-dns.net.
 pppo.gov.	10800	IN	NS	ns3-06.azure-dns.org.
