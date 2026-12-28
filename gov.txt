@@ -1,6 +1,6 @@
 ;;
 ;; Domain:     gov.
-;; Exported:   2026-12-27 14:26:05
+;; Exported:   2026-12-28 17:39:16
 ;;
 ;; This file is intended for use for informational and archival
 ;; purposes ONLY and MUST be edited before use on a production
@@ -24,7 +24,7 @@
 ;;
 ;; Use at your own risk.
 ;; SOA Record
-gov.	3600	IN	SOA	a.ns.gov. dns.cloudflare.com. 1798381219 3600 900 604800 300
+gov.	3600	IN	SOA	a.ns.gov. dns.cloudflare.com. 1798479122 3600 900 604800 300
 
 ;; A Records
 a1.domainops.gov.	3600	IN	A	162.159.8.76
@@ -2396,6 +2396,7 @@ houselive.gov.	3600	IN	DS	12142 8 2 2A6165F038F6BD641EC8F4A2F2D7FC0D1BBF6C5137FA
 housenewsletters.gov.	3600	IN	DS	20030 8 2 973092A6458231105A391B1565E98C8A1393EFC681E8C0BBB721993526B7B6F5
 housenewsletters.gov.	3600	IN	DS	40132 8 2 8BAC37C14A3781EC1BFF2BBDC77D6AF6648462BE541D67E28CE1C0323D396D04
 houstoncountyal.gov.	3600	IN	DS	23216 8 2 2CBD7C76F1BB68EA2D99A48644DAD1CFEC2830E6B4C2BB543EA23A6B0308A25C
+houstonsheriffga.gov.	3600	IN	DS	2371 13 2 ACB9A56392CA88EEF004C7A2FBE8BD9E560E602F012A00EDE09FC67D7D66E803
 howardchippewawi.gov.	3600	IN	DS	26961 13 1 BBBFE2696031A3D08D45EFCFE8BBF6178F7BD162
 howardchippewawi.gov.	3600	IN	DS	26961 13 2 138D6BCA5383CEE2372A81B774E5DA78B5204D0270527D6ED99A744C07AE15FF
 howellcountymo.gov.	3600	IN	DS	13210 13 2 83341AC87BD1A3408B28D41085E4A1AF50B9897E097FF6872C440139389ABB08
@@ -5118,8 +5119,8 @@ andersoncountytx.gov.	10800	IN	NS	ns2.cira.state.tx.us.
 andersoncountytx.gov.	10800	IN	NS	ns3.cira.state.tx.us.
 andersoncountytx.gov.	10800	IN	NS	ns4.cira.state.tx.us.
 andersoncountytx.gov.	10800	IN	NS	ns5.cira.state.tx.us.
-andersontn911.gov.	10800	IN	NS	ns37.domaincontrol.com.
-andersontn911.gov.	10800	IN	NS	ns38.domaincontrol.com.
+andersontn911.gov.	10800	IN	NS	adam.ns.cloudflare.com.
+andersontn911.gov.	10800	IN	NS	meadow.ns.cloudflare.com.
 andersontownshipoh.gov.	10800	IN	NS	ns28.domaincontrol.com.
 andersontownshipoh.gov.	10800	IN	NS	ns27.domaincontrol.com.
 andersontx.gov.	10800	IN	NS	ns2.a2hosting.com.
@@ -18601,12 +18602,8 @@ fortcollins-co.gov.	10800	IN	NS	ns4.fcgov.com.
 fortcollins-co.gov.	10800	IN	NS	ns3.fcgov.com.
 fortcollins.gov.	10800	IN	NS	ns3.fcgov.com.
 fortcollins.gov.	10800	IN	NS	ns4.fcgov.com.
-fortdeposital.gov.	10800	IN	NS	ns12.dnsmadeeasy.com.
-fortdeposital.gov.	10800	IN	NS	ns11.dnsmadeeasy.com.
-fortdeposital.gov.	10800	IN	NS	ns13.dnsmadeeasy.com.
-fortdeposital.gov.	10800	IN	NS	ns15.dnsmadeeasy.com.
-fortdeposital.gov.	10800	IN	NS	ns14.dnsmadeeasy.com.
-fortdeposital.gov.	10800	IN	NS	ns10.dnsmadeeasy.com.
+fortdeposital.gov.	10800	IN	NS	damien.ns.cloudflare.com.
+fortdeposital.gov.	10800	IN	NS	pearl.ns.cloudflare.com.
 fortdodge.gov.	10800	IN	NS	dns3.civicplus.com.
 fortdodge.gov.	10800	IN	NS	dns4.civicplus.com.
 fortgaywvpolice.gov.	10800	IN	NS	jerome.ns.cloudflare.com.
@@ -22498,6 +22495,8 @@ houstonms.gov.	10800	IN	NS	ns61.cloudns.net.
 houstonms.gov.	10800	IN	NS	ns62.cloudns.com.
 houstonms.gov.	10800	IN	NS	ns63.cloudns.net.
 houstonms.gov.	10800	IN	NS	ns64.cloudns.uk.
+houstonsheriffga.gov.	10800	IN	NS	lamar.ns.cloudflare.com.
+houstonsheriffga.gov.	10800	IN	NS	karsyn.ns.cloudflare.com.
 houstontx.gov.	10800	IN	NS	ns01.houstontx.gov.
 houstontx.gov.	10800	IN	NS	ns02.houstontx.gov.
 howardchippewawi.gov.	10800	IN	NS	ns-1770.awsdns-29.co.uk.
@@ -25856,8 +25855,8 @@ lesueurcounty.gov.	10800	IN	NS	ns2.state.mn.us.
 lesueurcounty.gov.	10800	IN	NS	ns3.state.mn.us.
 lesueurswcd.gov.	10800	IN	NS	merlin.ns.cloudflare.com.
 lesueurswcd.gov.	10800	IN	NS	alla.ns.cloudflare.com.
-lewesbpwde.gov.	10800	IN	NS	ns30.domaincontrol.com.
-lewesbpwde.gov.	10800	IN	NS	ns29.domaincontrol.com.
+lewesbpwde.gov.	10800	IN	NS	seth.ns.cloudflare.com.
+lewesbpwde.gov.	10800	IN	NS	sarah.ns.cloudflare.com.
 lewisborony.gov.	10800	IN	NS	ns0.wixdns.net.
 lewisborony.gov.	10800	IN	NS	ns1.wixdns.net.
 lewisboropd.gov.	10800	IN	NS	dns1.namecheaphosting.com.
@@ -41749,10 +41748,8 @@ techsharetx.gov.	10800	IN	NS	ns3-02.azuregov-dns.us.
 techsharetx.gov.	10800	IN	NS	ns1-02.azuregov-dns.us.
 techsharetx.gov.	10800	IN	NS	ns2-02.azuregov-dns.us.
 techsharetx.gov.	10800	IN	NS	ns4-02.azuregov-dns.us.
-tecumsehmi.gov.	10800	IN	NS	20mx2.mtaroutes.com.
-tecumsehmi.gov.	10800	IN	NS	30mx3.mtaroutes.com.
-tecumsehmi.gov.	10800	IN	NS	40mx4.mtaroutes.com.
-tecumsehmi.gov.	10800	IN	NS	10mx1.mtaroutes.com.
+tecumsehmi.gov.	10800	IN	NS	pdns07.domaincontrol.com.
+tecumsehmi.gov.	10800	IN	NS	pdns08.domaincontrol.com.
 tegacaysc.gov.	10800	IN	NS	a3.uberns.net.
 tegacaysc.gov.	10800	IN	NS	a3.uberns.com.
 tehama.gov.	10800	IN	NS	ram.ns.cloudflare.com.
@@ -44624,6 +44621,8 @@ tribaljusticeandsafety.gov.	10800	IN	NS	jonah.ns.cloudflare.com.
 tribaljusticeandsafety.gov.	10800	IN	NS	novalee.ns.cloudflare.com.
 tricountyconservancy-in.gov.	10800	IN	NS	ns75.domaincontrol.com.
 tricountyconservancy-in.gov.	10800	IN	NS	ns76.domaincontrol.com.
+tricountyfiremo.gov.	10800	IN	NS	kami.ns.cloudflare.com.
+tricountyfiremo.gov.	10800	IN	NS	elliott.ns.cloudflare.com.
 tricountyhealthut.gov.	10800	IN	NS	ns-445.awsdns-55.com.
 tricountyhealthut.gov.	10800	IN	NS	ns-637.awsdns-15.net.
 tricountyhealthut.gov.	10800	IN	NS	ns-1294.awsdns-33.org.
@@ -47676,6 +47675,8 @@ washtenawcounty-mi.gov.	10800	IN	NS	ns1.ewashtenaw.org.
 washtenawcounty-mi.gov.	10800	IN	NS	ns2.ewashtenaw.org.
 washtenaw.gov.	10800	IN	NS	ns1.ewashtenaw.org.
 washtenaw.gov.	10800	IN	NS	ns2.ewashtenaw.org.
+washtwpdaviessin.gov.	10800	IN	NS	hurley.ns.cloudflare.com.
+washtwpdaviessin.gov.	10800	IN	NS	yolanda.ns.cloudflare.com.
 waste.gov.	10800	IN	NS	wally.ns.cloudflare.com.
 waste.gov.	10800	IN	NS	ernest.ns.cloudflare.com.
 watabmn.gov.	10800	IN	NS	ns4-04.azure-dns.info.
@@ -49119,6 +49120,8 @@ woodfordcountyil.gov.	10800	IN	NS	ns06.domaincontrol.com.
 woodfordcountyil.gov.	10800	IN	NS	ns05.domaincontrol.com.
 woodfordcountyky.gov.	10800	IN	NS	ns21.domaincontrol.com.
 woodfordcountyky.gov.	10800	IN	NS	ns22.domaincontrol.com.
+woodfordhdky.gov.	10800	IN	NS	sage.ns.cloudflare.com.
+woodfordhdky.gov.	10800	IN	NS	paige.ns.cloudflare.com.
 woodhavenmi.gov.	10800	IN	NS	pdns02.domaincontrol.com.
 woodhavenmi.gov.	10800	IN	NS	pdns01.domaincontrol.com.
 woodheights-mo.gov.	10800	IN	NS	ns1.bluehost.com.
