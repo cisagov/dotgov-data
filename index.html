@@ -607,6 +607,37 @@
     window.history.replaceState({}, '', url);
   }
 
+  // Search (?q=) and column filters (?filter.<column>=, repeated for each
+  // selected value) are kept in the URL so a filtered view can be shared.
+  // Other parameters are left alone.
+  var FILTER_PARAM_PREFIX = 'filter.';
+
+  function syncFiltersToURL() {
+    var url = new URL(window.location.href);
+    Array.from(url.searchParams.keys()).forEach(function (key) {
+      if (key === 'q' || key.indexOf(FILTER_PARAM_PREFIX) === 0) url.searchParams.delete(key);
+    });
+    if (searchInput.value) url.searchParams.set('q', searchInput.value);
+    table.getHeaderFilters().forEach(function (filter) {
+      [].concat(filter.value).forEach(function (value) {
+        url.searchParams.append(FILTER_PARAM_PREFIX + filter.field, value);
+      });
+    });
+    window.history.replaceState({}, '', url);
+  }
+
+  // Only columns that exist in the loaded CSV are looked up, so unknown
+  // filter names in a URL are ignored
+  function resolveColumnFilters(fields, listColumns) {
+    var params = new URLSearchParams(window.location.search);
+    return fields
+      .map(function (field) {
+        var values = params.getAll(FILTER_PARAM_PREFIX + field).filter(Boolean);
+        return { field: field, value: listColumns[field] ? values : values[0] };
+      })
+      .filter(function (filter) { return filter.value && filter.value.length; });
+  }
+
   // Canonical production repo. Used as the fallback if the page can't detect a different repo from the URL
   var PRODUCTION_REPO = {owner: 'cisagov', repo: 'dotgov-data', branch: 'main'};
 
@@ -851,7 +882,11 @@
         col.headerFilter = 'list';
         col.headerFilterFunc = 'in'; // built-in: filterVal is an array, matches if rowVal is in it
         col.headerFilterParams = {
-          values: listColumns[field],
+          // Return nothing for Tabulator's initial, off-page call. Otherwise it
+          // counts values preset from the URL twice and they can't be deselected.
+          valuesLookup: function (cell) {
+            return cell.getElement().isConnected ? listColumns[field] : [];
+          },
           clearable: true,
           multiselect: true,
           // Tabulator writes dropdown values via innerHTML, which would
@@ -923,6 +958,8 @@
           pagination: true,
           paginationSize: resolvePageSize(),
           paginationSizeSelector: PAGE_SIZE_OPTIONS.slice(),
+          initialFilter: searchInput.value ? matchesSearch : false,
+          initialHeaderFilter: resolveColumnFilters(fields, listColumns),
           placeholder: 'No matching rows',
           height: '65vh',
           // Render header-menu popups (used by the freeze/unfreeze column
@@ -936,9 +973,7 @@
           updateRowCount(filteredRows.length, rows.length);
           activeFilterCount = filters.length;
           downloadBtn.textContent = activeFilterCount > 0 ? 'Download filtered CSV' : 'Download CSV';
-        });
-        table.on('tableBuilt', function () {
-          updateRowCount(rows.length, rows.length);
+          syncFiltersToURL();
         });
         table.on('pageSizeChanged', function (size) {
           syncPageSizeToURL(size);
@@ -962,23 +997,25 @@
       : 'Showing <strong>' + shown.toLocaleString() + '</strong> of ' + total.toLocaleString() + ' rows';
   }
 
+  function matchesSearch(data) {
+    var term = searchInput.value.toLowerCase();
+    return Object.keys(data).some(function (key) {
+      return String(data[key] || '').toLowerCase().indexOf(term) !== -1;
+    });
+  }
+
   // Debounced global search across all columns
+  searchInput.value = new URLSearchParams(window.location.search).get('q') || '';
   var searchTimeout = null;
   searchInput.addEventListener('input', function () {
     clearTimeout(searchTimeout);
-    var value = searchInput.value;
     searchTimeout = setTimeout(function () {
       if (!table) return;
-      if (!value) {
-        table.clearFilter(true); // keep header filters, drop the global one
-        return;
+      if (searchInput.value) {
+        table.setFilter(matchesSearch);
+      } else {
+        table.clearFilter(); // keep header filters, drop the global one
       }
-      table.setFilter(function (data) {
-        return Object.keys(data).some(function (key) {
-          var cell = data[key];
-          return cell && String(cell).toLowerCase().indexOf(value.toLowerCase()) !== -1;
-        });
-      });
     }, 200);
   });
 
